@@ -1,16 +1,17 @@
-## Hi there 👋
+# elanouyong-pixel
 
-<!--
-**elanouyong-pixel/elanouyong-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Builder of live-stream discovery tools and video aggregation projects.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[ivwork.net](https://ivwork.net/)** — Live stream discovery hub. Real-time directory of Twitch and Kick channels, organized by game category, live rankings, trending channels, and movie trailers. Multi-language interface (EN / JA / KO / ZH).
+
+## What I work on
+
+- Live-stream channel indexing and categorization (Twitch, Kick)
+- Video content aggregation and multi-source playback
+- Lightweight web tools for tracking trending streamers and games
+
+## Contact
+
+Open an issue in one of my repos, or reach me via the [site contact page](https://ivwork.net/contact/).
